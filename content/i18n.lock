@@ -150,8 +150,8 @@
       "en": "8e132efda34cf4a3cc44450747c7cc545af0bef82317a7884ad963be631cc7bc"
     },
     "profile.yaml#/summary": {
-      "tr": "ad3f98937d3de5383ea2d844e6fd220bcad69dbf0afe7f19740c07c6436f1d0d",
-      "en": "ed0a923ced97230b5447c20091fb7e2e6c2f6b87bdb14e3e2447a9c525bfd013"
+      "tr": "5dce3c15af29900e8403c4ef4e126ffd017902039fd228094332f219902aeb02",
+      "en": "2a5dfc022152a25776a5ff22215d530d42eba972e85502306906be4bffba0234"
     },
     "profile.yaml#/targetRole": {
       "tr": "ee81bb6e690434f73559e32b67666f62a48d39abf6e55f74ab1109450faf0601",
@@ -160,6 +160,10 @@
     "profile.yaml#/workPreference": {
       "tr": "4348de48456ee62f99956fc1c5a4fa707ac533d8cdcae6213c2b8a6d4cfaef4e",
       "en": "e2ca6b3db6dc3fdd383c2b33744f007c0a830dcb2e19c72886c6e311f977ca1b"
+    },
+    "projects.yaml#/items/ai-dev-pipeline/summary": {
+      "tr": "bd86fcc7d23df3fc650ac8ce9c45da2ec85c9ccda3d8655c8d9f756391e1715a",
+      "en": "af9cf69dcf5ce9cb2cb1adb04798e2bf3acd75c2c36f807a06d4302f546395b7"
     },
     "projects.yaml#/items/cv-vitrin/summary": {
       "tr": "9eb2877b297e00357c63feead3427f5404b89e5d73745c6c20309822d9a5c75a",

@@ -4,13 +4,13 @@ targetRole:
   en: Software Team Lead · Backend Developer
 summary:
   tr: >-
-    Java ve Spring Boot ile backend servisleri geliştiren, savunma sanayi ve kimlik erişim
-    cihazları projelerinde ekip yöneten yazılım mühendisiyim. Monolitik mimaride deneyimliyim;
-    mikroservis ve dağıtık sistemlere yöneliyorum.
+    Java ve Spring Boot ile backend servisleri geliştiren, kimlik erişim cihazları projelerinde
+    ekip yöneten yazılım mühendisiyim. Monolitik mimaride deneyimliyim; mikroservis ve dağıtık
+    sistemlere yöneliyorum.
   en: >-
     I am a software engineer who builds backend services with Java and Spring Boot and leads a
-    team on defense-industry and identity access device projects. I am experienced with
-    monolithic architecture and moving toward microservices and distributed systems.
+    team on identity access device projects. I am experienced with monolithic architecture and
+    moving toward microservices and distributed systems.
 location:
   tr: Ankara, Türkiye
   en: Ankara, Türkiye

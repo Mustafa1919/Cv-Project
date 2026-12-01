@@ -13,6 +13,17 @@ items:
       - java
       - spring-boot
       - postgresql
+  - id: ai-dev-pipeline
+    name: AI Dev Pipeline
+    summary:
+      tr: >-
+        Kişisel projeler: ayrı sözleşme, geliştirme ve inceleme rolleri; kabul testlere bağlı.
+        Bir koşuda 45 inceleme bulgusu (7 yüksek); maliyet ölçülüp yeniden tasarlandı. Claude,
+        WorkFollowUp commit'lerinde ortak yazardır.
+      en: >-
+        Personal projects: separate contract, development and review roles; test-gated acceptance.
+        45 review findings (7 high) in one run; redesigned after measuring cost. Claude co-authors
+        WorkFollowUp commits.
   - id: cv-vitrin
     name: Cv-Project
     summary:
