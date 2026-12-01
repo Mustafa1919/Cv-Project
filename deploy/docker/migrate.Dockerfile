@@ -1,5 +1,5 @@
 ARG FLYWAY_IMAGE=flyway/flyway:13.9.0-alpine@sha256:ae8e985a8caf73181a39aad823690f27d55c850d4c5cea92a94c0ce4b3943156
-ARG RUNTIME_IMAGE=eclipse-temurin:25.0.4.1_1-jre-noble@sha256:d9a39a23634650173f1e2bbc176227af9728587ecf0f4b62d53e9355cd7a19ab
+ARG RUNTIME_IMAGE=eclipse-temurin:25.0.5.1_2-jre-noble@sha256:e7c82c0971967388515e64f063e4dd5a162c5250991ba514a3f33d2146037185
 
 FROM ${FLYWAY_IMAGE} AS flyway
 # Only PostgreSQL is migrated. The other bundled drivers are 290 MB of unused code whose
